@@ -16,3 +16,22 @@ Alternativas gratuitas e de código aberto a ferramentas pagas de voz, vídeo, n
 ## Por onde começar
 - Baixar e usar: AppFlowy (notas), OpenWhispr (ditado por voz), Cap (gravação de tela) e VoiceStudio (clonagem de voz local) são as opções mais simples para começar, instalando no próprio computador.
 - Instalação mais técnica: Open Generative AI, OpenSEO, OpenProject, Cal.diy e Chatwoot pedem mais cuidado, pois podem exigir chave paga, dados pagos por uso ou instalação em servidor.
+
+## Mais 10 alternativas gratuitas (17/12/2026)
+
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — baixar vídeos próprios ou autorizados, alternativa gratuita para guardar conteúdo offline.
+- [Ollama](https://github.com/ollama/ollama) — rodar modelos de IA no próprio computador, sem depender de IA na nuvem.
+- [Fooocus](https://github.com/lllyasviel/Fooocus) — gerar imagens com IA no computador, alternativa gratuita ao Midjourney.
+- [Whisper](https://github.com/openai/whisper) — transcrever áudio e vídeo para texto, útil para áudios e reuniões.
+
+ - [Plausible](https://github.com/plausible/community-edition) — medir visitas de site de forma simples e privada, alternativa ao Google Analytics.
+- [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) — notas e organização pessoal, alternativa gratuita ao Notion.
+
+ - [Penpot](https://github.com/penpot/penpot) — desenho de telas e protótipos, alternativa gratuita ao Figma.
+- [n8n](https://github.com/n8n-io/n8n) — automatizar tarefas ligando aplicativos, alternativa a ferramentas pagas de automação.
+
+ - [Cal.diy](https://github.com/calcom/cal.diy) — página de agendamento de horários, alternativa gratuita ao Calendly.
+- [Bitwarden](https://github.com/bitwarden/server) — cofre de senhas gratuito e de código aberto, alternativa ao 1Password.
+
+Aviso: vários precisam ser instalados no computador ou em servidor; são gratuitos, mas nem todos são só baixar e usar.
+
